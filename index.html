@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infographic Tĩnh: Khám Phá Thần Kinh Chi Dưới</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: #f0f4f8;
+            color: #374151;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 350px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.07), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.5s ease, box-shadow 0.5s ease, opacity 0.5s ease;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        .card.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .stat-number {
+            font-size: 4.5rem;
+            font-weight: 800;
+            line-height: 1;
+            color: #005CB9;
+        }
+        .flowchart-container {
+            position: relative;
+            padding: 2rem 0;
+        }
+        .fc-level {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        .fc-node {
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            border: 2px solid;
+            background-color: white;
+            z-index: 10;
+            min-width: 100px;
+        }
+        .fc-line {
+            position: absolute;
+            background-color: #8AC4EB;
+            z-index: 1;
+        }
+        .fc-line.vertical {
+            width: 2px;
+            height: 50px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .case-study-icon {
+            font-size: 3rem;
+            line-height: 1;
+            margin-bottom: 1rem;
+        }
+        .header-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 1rem;
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+        .ai-generated-content {
+            background-color: #f3f4f6;
+            border-left: 4px solid #4f46e5;
+            padding: 1rem;
+            margin-top: 1rem;
+            border-radius: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="bg-gradient-to-br from-[#00449E] to-[#0075D4] text-white p-8 text-center shadow-lg overflow-hidden">
+        <div class="header-icon">🧠</div>
+        <h1 class="text-4xl md:text-5xl font-extrabold mb-2 tracking-tight">Hành Trình Mạng Lưới Thần Kinh Chi Dưới</h1>
+        <p class="text-lg md:text-xl text-[#a2c9e8] max-w-3xl mx-auto">Một khám phá trực quan về cấu trúc, chức năng và những ứng dụng lâm sàng thiết yếu.</p>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+        
+        <section id="plexus-lumbar" class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-4 text-[#005CB9]">Phần 1: Đám Rối Thắt Lưng (L1-L4)</h2>
+            <p class="text-center max-w-3xl mx-auto mb-8 text-gray-600">Nguồn năng lượng cho mặt trước đùi, nằm ẩn mình trong cơ thắt lưng lớn, điều khiển các động tác duỗi gối và gấp hông quan trọng.</p>
+            
+            <div class="card p-6 md:p-8 mb-8">
+                <h3 class="text-2xl font-bold mb-6 text-center text-[#0075D4]">Sơ Đồ Phân Nhánh Đám Rối Thắt Lưng</h3>
+                <div class="flowchart-container">
+                    <div class="fc-level" style="justify-content: center;">
+                        <div class="fc-node border-[#00449E] text-[#00449E]">Rễ T12, L1, L2, L3, L4</div>
+                    </div>
+                    <div class="fc-level" style="margin-bottom: 80px;">
+                        <div class="fc-node border-[#4196E0] text-[#4196E0]">TK Chậu-Hạ Vị (L1)</div>
+                        <div class="fc-node border-[#4196E0] text-[#4196E0]">TK Chậu-Bẹn (L1)</div>
+                        <div class="fc-node border-[#4196E0] text-[#4196E0]">TK Sinh Dục-Đùi (L1, L2)</div>
+                        <div class="fc-node border-[#4196E0] text-[#4196E0]">TK Bì Đùi Ngoài (L2, L3)</div>
+                    </div>
+                    <div class="fc-level" style="margin-bottom: 20px;">
+                        <div class="relative">
+                            <div class="fc-node border-[#0075D4] text-[#0075D4]">Nhánh Sau (L2, L3, L4)</div>
+                            <div class="fc-line vertical" style="top: 100%;"></div>
+                        </div>
+                        <div class="relative">
+                            <div class="fc-node border-[#005CB9] text-[#005CB9]">Nhánh Trước (L2, L3, L4)</div>
+                             <div class="fc-line vertical" style="top: 100%;"></div>
+                        </div>
+                    </div>
+                    <div class="fc-level" style="margin-bottom: 0;">
+                        <div class="fc-node bg-[#0075D4] text-white shadow-lg">TK ĐÙI</div>
+                        <div class="fc-node bg-[#005CB9] text-white shadow-lg">TK BỊT</div>
+                    </div>
+                </div>
+                <p class="mt-4 text-sm text-gray-500 text-center">Sơ đồ cho thấy sự phân chia thành các nhánh bì (chi phối cảm giác) và hai nhánh vận động chính: Thần kinh Đùi (từ các nhánh sau) và Thần kinh Bịt (từ các nhánh trước).</p>
+            </div>
+        </section>
+
+        <section id="plexus-sacral" class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-4 text-[#005CB9]">Phần 2: Đám Rối Cùng (L4-S4) - Gã Khổng Lồ Phía Sau</h2>
+            <p class="text-center max-w-3xl mx-auto mb-8 text-gray-600">Đám rối lớn nhất cơ thể, tạo ra thần kinh Ngồi - dây thần kinh dài và dày nhất, chi phối toàn bộ phần sau của chi dưới.</p>
+            
+             <div class="card p-6 lg:col-span-3">
+                <h3 class="text-2xl font-bold mb-6 text-center text-[#0075D4]">Cấu Trúc Đám Rối Cùng & Thần Kinh Ngồi</h3>
+                 <div class="flowchart-container">
+                    <div class="fc-level" style="justify-content: center;">
+                        <div class="fc-node border-[#00449E] text-[#00449E]">Thân TL-Cùng (L4,L5) & Rễ S1, S2, S3, S4</div>
+                    </div>
+                    <div class="fc-level" style="margin-bottom: 80px;">
+                        <div class="fc-node border-[#4196E0] text-[#4196E0]">TK Mông Trên (L4,L5,S1)</div>
+                        <div class="fc-node border-[#4196E0] text-[#4196E0]">TK Mông Dưới (L5,S1,S2)</div>
+                        <div class="fc-node border-[#4196E0] text-[#4196E0]">TK Bì Đùi Sau (S1,S2,S3)</div>
+                    </div>
+                    <div class="fc-level" style="margin-bottom: 20px;">
+                        <div class="fc-node bg-[#0075D4] text-white shadow-lg">Thành phần Mác Chung (Nhánh sau L4-S2)</div>
+                        <div class="fc-node bg-[#005CB9] text-white shadow-lg">Thành phần Chày (Nhánh trước L4-S3)</div>
+                    </div>
+                    <div class="text-center text-4xl font-bold text-gray-400 mb-4">↓</div>
+                    <div class="fc-level" style="justify-content: center; margin-bottom: 0;">
+                         <div class="fc-node bg-gray-700 text-white text-lg py-3 px-6 shadow-xl">THẦN KINH NGỒI</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="clinical-corner" class="mb-12">
+            <h2 class="text-3xl font-bold text-center mb-4 text-[#005CB9]">Góc Lâm Sàng: Khi Thần Kinh Lên Tiếng</h2>
+            <p class="text-center max-w-3xl mx-auto mb-8 text-gray-600">Tổn thương thần kinh gây ra các hội chứng đặc trưng, là chìa khóa vàng giúp các bác sĩ chẩn đoán chính xác vị trí và nguyên nhân.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card p-6 text-center lg:col-span-1 md:col-span-2">
+                    <div class="case-study-icon">👨‍⚕️</div>
+                    <h3 class="text-xl font-bold mb-3 text-[#0075D4]">Case Study: Bàn Chân Rơi</h3>
+                    <div class="text-left text-gray-600 space-y-2 mb-4">
+                        <p><strong>Bệnh nhân:</strong> Ông An, 55 tuổi, sau tai nạn giao thông bị gãy cổ xương mác.</p>
+                        <p><strong>Triệu chứng:</strong> Không thể nhấc bàn chân lên, dáng đi "lết" và phải nhấc gối cao để chân không quét đất. Mất cảm giác mu chân.</p>
+                        <p><strong>Chẩn đoán:</strong> Tổn thương <strong class="text-[#005CB9]">Thần kinh Mác Chung</strong> tại vị trí nó quấn quanh cổ xương mác.</p>
+                    </div>
+                    <div class="ai-generated-content">
+                        <h4 class="font-bold text-lg mb-2 text-[#4338ca]">Phân Tích Chi Tiết</h4>
+                        <p><strong>1. Cơ chế giải phẫu của tổn thương:</strong> Thần kinh mác chung chạy rất nông, quấn quanh cổ xương mác ngay sau khi rời khỏi hố khoeo. Do đó, nó rất dễ bị tổn thương bởi các chấn thương trực tiếp, gãy xương ở vùng này, hoặc bị chèn ép do bó bột quá chặt. Gãy cổ xương mác có thể trực tiếp làm dập, căng giãn hoặc cắt đứt thần kinh.</p>
+                        <p><strong>2. Giải thích triệu chứng:</strong></p>
+                        <ul class="list-disc list-inside space-y-1 mt-2">
+                            <li><strong>Bàn chân rơi (Vận động):</strong> Thần kinh mác chung chi phối toàn bộ các cơ ở khoang trước cẳng chân (thực hiện động tác gấp mu/duỗi bàn chân) và khoang ngoài cẳng chân (nghiêng ngoài bàn chân). Khi liệt, bàn chân không thể nhấc lên được, dẫn đến dáng đi đặc trưng phải nhấc cao gối để mũi chân không quét đất (dáng đi gà trống).</li>
+                            <li><strong>Mất cảm giác mu chân (Cảm giác):</strong> Các nhánh bì của thần kinh mác chung (mác nông và mác sâu) chi phối cảm giác cho phần lớn mu bàn chân và mặt trước-ngoài cẳng chân. Tổn thương thần kinh này sẽ gây ra mất cảm giác ở vùng tương ứng.</li>
+                        </ul>
+                        <p><strong>3. Hướng chẩn đoán:</strong></p>
+                         <ul class="list-disc list-inside space-y-1 mt-2">
+                            <li><strong>Lâm sàng:</strong> Kiểm tra sức cơ gấp mu và nghiêng ngoài. Kiểm tra vùng mất cảm giác. Một dấu hiệu quan trọng là phản xạ gân gót (do thần kinh chày chi phối) vẫn bình thường, giúp loại trừ tổn thương thần kinh ngồi cao hơn.</li>
+                            <li><strong>Cận lâm sàng:</strong> X-quang để xác nhận gãy xương. Điện cơ ký (EMG) và đo tốc độ dẫn truyền thần kinh (NCS) là tiêu chuẩn vàng để xác định mức độ và tiên lượng phục hồi của tổn thương thần kinh.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card p-6 text-center">
+                    <div class="stat-number">90%</div>
+                    <h3 class="text-xl font-bold mt-2 mb-2">Đau Thần Kinh Tọa</h3>
+                    <p class="text-gray-600">Khoảng 90% trường hợp là do <strong class="text-[#005CB9]">chèn ép rễ thần kinh</strong> ở cột sống (thoát vị đĩa đệm), không phải do tổn thương trực tiếp dây thần kinh ở mông.</p>
+                </div>
+                <div class="card p-6 text-center">
+                    <div class="case-study-icon">🚶‍♀️</div>
+                    <h3 class="text-xl font-bold mb-2">Dấu Hiệu Trendelenburg</h3>
+                    <p class="text-gray-600">Tổn thương <strong class="text-[#005CB9]">TK Mông Trên</strong> làm yếu cơ mông nhỡ/bé, khiến khung chậu bị sụp về bên lành khi đứng một chân. Dáng đi lảo đảo đặc trưng.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="ai-quiz" class="mb-12">
+            <div class="card p-6 md:p-8 text-center">
+                <div class="header-icon" style="background-color: #e0e7ff;">💡</div>
+                <h2 class="text-3xl font-bold mb-4 text-[#4338ca]">✨ Ôn Tập Cùng AI</h2>
+                <p class="text-center max-w-2xl mx-auto mb-6 text-gray-600">Kiểm tra lại kiến thức của bạn với các câu hỏi trắc nghiệm được tạo sẵn.</p>
+                <div class="ai-generated-content space-y-4">
+                    <div>
+                        <p><strong>Câu 1:</strong> Một bệnh nhân không thể đứng trên gót chân nhưng vẫn có thể đứng trên đầu ngón chân. Tình trạng này gợi ý tổn thương khu trú ở thần kinh nào?</p>
+                        <ul class="list-none p-0 mt-2">
+                            <li>A. Thần kinh Chày</li>
+                            <li>B. Thần kinh Mác chung</li>
+                            <li>C. Thần kinh Ngồi</li>
+                            <li>D. Thần kinh Đùi</li>
+                        </ul>
+                        <p class="mt-2"><strong>Đáp án đúng: B.</strong><br><em>Giải thích:</em> Đứng trên gót chân đòi hỏi sự co của các cơ gấp mu bàn chân (khoang trước cẳng chân), do thần kinh Mác chung chi phối. Đứng trên đầu ngón chân đòi hỏi sự co của các cơ gấp gan bàn chân (khoang sau), do thần kinh Chày chi phối. Chức năng của thần kinh Chày còn nguyên vẹn.</p>
+                    </div>
+                    <hr>
+                    <div>
+                        <p><strong>Câu 2:</strong> Cấu trúc thần kinh nào sau đây rời khỏi chậu hông qua lỗ ngồi lớn, ở vị trí <strong>TRÊN</strong> cơ hình quả lê?</p>
+                        <ul class="list-none p-0 mt-2">
+                            <li>A. Thần kinh Ngồi</li>
+                            <li>B. Thần kinh Mông dưới</li>
+                            <li>C. Thần kinh Mông trên</li>
+                            <li>D. Thần kinh Thẹn</li>
+                        </ul>
+                        <p class="mt-2"><strong>Đáp án đúng: C.</strong><br><em>Giải thích:</em> Cơ hình quả lê là mốc giải phẫu quan trọng. Thần kinh mông trên là cấu trúc thần kinh chính đi ra ở phía trên cơ này. Tất cả các thần kinh còn lại trong danh sách đều đi ra ở phía dưới cơ hình quả lê.</p>
+                    </div>
+                    <hr>
+                    <div>
+                        <p><strong>Câu 3:</strong> Tổn thương hoàn toàn thần kinh ngồi sẽ <strong>KHÔNG</strong> gây ra triệu chứng nào sau đây?</p>
+                        <ul class="list-none p-0 mt-2">
+                            <li>A. Mất khả năng gấp gối</li>
+                            <li>B. Mất khả năng duỗi gối</li>
+                            <li>C. Bàn chân rơi</li>
+                            <li>D. Mất cảm giác gan chân</li>
+                        </ul>
+                        <p class="mt-2"><strong>Đáp án đúng: B.</strong><br><em>Giải thích:</em> Động tác duỗi gối được thực hiện bởi cơ tứ đầu đùi, do thần kinh Đùi (thuộc đám rối thắt lưng) chi phối. Thần kinh ngồi chi phối các cơ gấp gối và toàn bộ các cơ dưới gối, do đó tổn thương nó sẽ gây ra các triệu chứng A, C, và D.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#00449E] text-white p-6 text-center mt-12">
+        <p class="font-semibold text-lg">TEAM<span class="text-[#8AC4EB]">DR</span>CAT</p>
+        <p class="text-sm text-[#a2c9e8]">Dữ liệu được biên soạn bởi TEAMDRCAT dựa trên kiến thức chuẩn Y Hà Nội</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const cards = document.querySelectorAll('.card');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            cards.forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
+
+</body>
+</html>
